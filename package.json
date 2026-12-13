@@ -39,7 +39,7 @@
     "drizzle-orm": "^0.45.4",
     "embla-carousel-autoplay": "^8.6.0",
     "embla-carousel-react": "^8.6.0",
-    "framer-motion": "^14.6.0",
+    "framer-motion": "^15.0.2",
     "geist": "^1.9.2",
     "libphonenumber-js": "^1.13.18",
     "lucide-react": "^1.89.0",
